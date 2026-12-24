@@ -1,27 +1,57 @@
-Hi there, I'm Amit Kumar 👋
+# Hi, I'm Amit Kumar 👋
 
+### Full Stack Developer | React.js | Next.js | TypeScript | Node.js
 
-Full Stack Developer | React.js • Next.js • TypeScript • Node.js • Nest.js
+I'm a Full Stack Developer with 4+ years of experience building scalable and responsive web applications.
 
-I am a Full Stack Developer with 4+ years of experience building fast, scalable, and production-grade web applications across SaaS, FinTech, Real Estate, and Marketplace domains. I specialize in reusable React component libraries, dynamic Role-Based Access Control (RBAC) systems, and end-to-end payment & API integrations.
-• 🔭 Currently open to Full Stack / Senior Frontend / React.js / Next.js roles
-• ⚡ Immediate Joiner (Available for Noida, Greater Noida, Ghaziabad, Delhi NCR, Gurugram, or Remote)
-• 🌐 Portfolio: amitlamba.vercel.app
-• 💼 LinkedIn: linkedin.com/in/amit-kumar-a882921b2
-• 📫 Reach me at: theamit372@gmail.com
+I enjoy developing modern user interfaces, reusable components, REST APIs, and secure applications using React.js, Next.js, TypeScript, and Node.js.
 
-🛠️ Tech Stack
+### 🚀 About Me
 
-• Languages: JavaScript (ES6+), TypeScript, SQL
-• Frontend: React.js, Next.js, Redux Toolkit, TanStack Query, TanStack Table, Zustand, React Hook Form, Tailwind CSS
-• Backend & APIs: Node.js, Express.js, Nest.js, REST APIs, Redis, JWT, Middleware
-• Databases & ORMs: MongoDB, MySQL, Sequelize ORM, Prisma
-• Cloud, DevOps & Testing: AWS, Docker, CI/CD Pipelines, Jest, React Testing Library
-• Integrations & Tools: Stripe, PayPal, Checkr API, Agora, Git, GitHub, Postman, JIRA
+- 💻 4+ years of experience in web development.
+- ⚛️ Focused on React.js, Next.js, TypeScript, and Node.js.
+- 🔐 Experienced in Role-Based Access Control (RBAC) and authentication.
+- 🔗 Skilled in REST API integration and payment gateways.
+- 📈 Interested in performance optimization and scalable applications.
+- 💼 Open to Full Stack and Frontend Developer opportunities.
+- 📍 Based in India | Available for immediate joining.
 
-🚀 Key Highlights & Impact
+### 🛠️ Tech Stack
 
-• Reusable UI Architecture: Built 40+ modular React components and custom hooks to speed up feature delivery.
-• Access Control by Design: Engineered dynamic RBAC supporting 30+ permission configurations across multi-role platforms.
-• End-to-End Marketplace Systems: Integrated Stripe payments, Checkr background checks, and Agora real-time communication serving 1,000+ users.
-• Performance Optimization: Improved high-traffic APIs and database queries using Redis caching and Sequelize ORM.
+**Frontend**
+- React.js, Next.js, JavaScript, TypeScript
+- Redux Toolkit, Zustand, TanStack Query
+- HTML5, CSS3, Tailwind CSS
+
+**Backend**
+- Node.js, Express.js, NestJS
+- REST APIs, JWT, Redis
+
+**Database & ORM**
+- MongoDB, MySQL
+- Sequelize, Prisma
+
+**Tools & Integrations**
+- Git, GitHub, Postman, JIRA
+- Stripe, PayPal
+- Docker, AWS, CI/CD
+- Jest, React Testing Library
+
+### 💡 What I Work On
+
+- Building reusable and scalable React components.
+- Developing full-stack web applications.
+- Implementing authentication and role-based permissions.
+- Integrating REST APIs and third-party services.
+- Building dashboards and data-driven applications.
+- Improving application performance and user experience.
+
+### 🌐 Connect With Me
+
+- **Portfolio:** https://amitlamba.vercel.app
+- **LinkedIn:** https://www.linkedin.com/in/amit-kumar-a882921b2
+- **Email:** theamit372@gmail.com
+
+---
+
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
